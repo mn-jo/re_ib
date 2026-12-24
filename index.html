@@ -1,0 +1,259 @@
+<!DOCTYPE html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>시녀한테 이러시면 안 되세요 - 궁정 안내서</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;700&family=Cormorant+Garamond:ital,wght@0,500;0,700;1,500&family=Noto+Serif+KR:wght@400;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#2b1a12;--parch:#f1e4c8;--parch2:#e7d3a9;--wine:#6e1423;--wine2:#4a0c18;--gold:#b8893a;--gold2:#e0bb6a;--teal:#1f4a52;}
+*{box-sizing:border-box;margin:0;padding:0}
+body,p,li,h1,h2,h3,h4,.role,.lead,.box{word-break:keep-all;overflow-wrap:break-word}
+body{font-family:'Noto Serif KR',serif;color:var(--ink);line-height:1.8;background:#2a0d12;
+background-image:radial-gradient(circle at 50% 0,#5a1624 0,#2a0d12 60%);}
+.sheet{max-width:1040px;margin:0 auto;background:var(--parch);position:relative;
+background-image:radial-gradient(ellipse at 20% 10%,rgba(255,255,255,.35),transparent 50%),radial-gradient(ellipse at 90% 90%,rgba(140,90,30,.18),transparent 55%);
+box-shadow:0 0 60px #000a;border-left:10px solid var(--wine);border-right:10px solid var(--wine)}
+.sheet::before,.sheet::after{content:"";position:absolute;left:0;right:0;height:14px;background:repeating-linear-gradient(90deg,var(--gold) 0 14px,var(--wine) 14px 28px,var(--teal) 28px 42px,var(--wine) 42px 56px)}
+.sheet::before{top:0}.sheet::after{bottom:0}
+header{text-align:center;padding:80px 24px 48px;border-bottom:1px solid var(--gold)}
+.cross{font-family:'Cinzel',serif;letter-spacing:.5em;color:var(--gold);font-size:.8rem}
+h1{font-size:clamp(1.9rem,5vw,3.2rem);color:var(--wine2);margin:14px 0 6px;line-height:1.3;font-weight:700}
+.sub{font-family:'Cormorant Garamond',serif;font-style:italic;font-size:1.25rem;color:var(--teal)}
+.orn{margin:22px auto 0;width:220px;height:14px;background:linear-gradient(90deg,transparent,var(--gold),transparent);clip-path:polygon(0 50%,45% 40%,50% 0,55% 40%,100% 50%,55% 60%,50% 100%,45% 60%)}
+nav{position:sticky;top:0;z-index:5;display:flex;flex-wrap:wrap;justify-content:center;gap:6px 22px;padding:10px;background:var(--wine2);border-bottom:2px solid var(--gold)}
+nav a{color:var(--gold2);text-decoration:none;font-size:.9rem;letter-spacing:.08em}nav a:hover{color:#fff}
+section{padding:54px 34px 10px}
+h2{font-family:'Cinzel','Noto Serif KR',serif;font-size:1.6rem;color:var(--wine);text-align:center;margin-bottom:6px}
+h2 small{display:block;font-family:'Noto Serif KR';font-size:.8rem;color:var(--gold);letter-spacing:.3em;margin-top:2px}
+.lead{max-width:680px;margin:14px auto 28px;text-align:center}
+.box{border:1px solid var(--gold);outline:4px double rgba(184,137,58,.35);outline-offset:4px;background:rgba(255,250,235,.55);padding:20px 24px;margin:20px 0}
+.grid3{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.grid3 .box{margin:6px}.box h4{color:var(--wine);margin-bottom:6px}
+.box ul{padding-left:1.1em;font-size:.95rem}
+.filters{display:flex;justify-content:center;gap:8px;margin-bottom:26px;flex-wrap:wrap}
+.filters button{font:inherit;font-size:.9rem;padding:6px 20px;background:transparent;border:1px solid var(--wine);color:var(--wine);cursor:pointer}
+.filters button.on{background:var(--wine);color:var(--gold2)}
+.cards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:22px}
+.card{background:#fbf3de;border:1px solid var(--gold);box-shadow:0 4px 14px #5a3a1a33;display:flex;flex-direction:column;transition:.25s}
+.card:hover{transform:translateY(-4px);box-shadow:0 10px 22px #5a3a1a55}
+.card.hide{display:none}
+.portrait{position:relative;aspect-ratio:2/1;background:linear-gradient(160deg,var(--wine),var(--wine2));border-bottom:3px solid var(--gold);overflow:hidden;display:flex;align-items:center;justify-content:center}
+.portrait img{width:100%;height:100%;object-fit:cover;object-position:center}
+.mono{font-size:3rem;color:var(--gold2)}
+.info{padding:16px 18px 18px}
+.badge{display:inline-block;font-size:.7rem;background:var(--teal);color:#fff;padding:0 10px;letter-spacing:.2em}
+.card[data-g=main] .badge{background:var(--wine)}.card[data-g=etc] .badge{background:var(--gold)}
+h3{font-size:1.25rem;color:var(--wine2);margin-top:6px;line-height:1.35}
+.es{font-family:'Cormorant Garamond',serif;font-style:italic;color:#6a5236;font-size:1rem;line-height:1.3}
+.role{font-weight:600;color:var(--teal);font-size:.9rem;margin-top:6px}
+.age{font-size:.8rem;color:#7a6446;margin-bottom:8px}
+.info p{font-size:.88rem;line-height:1.75;text-align:left}
+.tags{margin-top:10px;display:flex;gap:6px;flex-wrap:wrap}.tags i{font-style:normal;font-size:.72rem;border:1px solid var(--gold);padding:0 8px;color:var(--wine)}
+.tree{display:grid;gap:14px}
+.rel{display:flex;flex-wrap:wrap;gap:8px;align-items:center;font-size:.92rem}
+.rel b{color:var(--wine);min-width:96px}
+.pill{background:var(--wine);color:var(--gold2);padding:0 12px;font-size:.85rem}
+.pill.t{background:var(--teal)}
+.arrow{color:var(--gold)}
+ol.steps{counter-reset:s;list-style:none;max-width:720px;margin:auto}
+ol.steps li{counter-increment:s;padding:12px 0 12px 56px;position:relative;border-bottom:1px dotted var(--gold)}
+ol.steps li::before{content:counter(s,upper-roman);position:absolute;left:0;top:10px;width:40px;height:40px;line-height:38px;text-align:center;border:1px solid var(--gold);color:var(--wine);font-family:'Cinzel',serif;background:#fbf3de}
+footer{text-align:center;padding:40px 20px 56px;color:#6a5236;font-size:.85rem}
+html{scroll-behavior:smooth}
+section[id]{scroll-margin-top:64px}
+@media(max-width:640px){section[id]{scroll-margin-top:60px}}
+@media(max-width:360px){nav a{font-size:.92rem}}
+@media(max-width:560px){section{padding:40px 16px 6px}.sheet{border-width:4px}}
+
+.rel{justify-content:center}
+.rel b{flex:0 0 100%;text-align:center;min-width:0;letter-spacing:.2em;border-bottom:1px dotted var(--gold);padding-bottom:2px}
+.pill{padding:3px 14px;text-align:center}
+.arrow{font-size:.82rem;color:#7a6446;text-align:center}
+@media(max-width:640px){
+.sheet{border-left-width:5px;border-right-width:5px}
+header{padding:64px 16px 36px}
+nav{display:grid;grid-template-columns:repeat(4,1fr);gap:0;padding:0}nav a{font-size:1rem;font-weight:600;letter-spacing:.02em;text-align:center;padding:14px 2px;white-space:nowrap;border-left:1px solid rgba(212,175,55,.25)}nav a:first-child{border-left:0}nav a:active{background:rgba(255,255,255,.12);color:#fff}
+.cards{grid-template-columns:1fr}
+.box{padding:16px 14px;outline-offset:3px}
+.tree{gap:22px}
+.rel{flex-direction:column;align-items:stretch;gap:6px}
+.rel b{flex:none}
+.pill{display:block;width:100%;font-size:.9rem}
+.arrow{display:block;width:100%;position:relative;padding:2px 0}
+.arrow::before,.arrow::after{content:"";display:inline-block;width:18%;height:1px;background:var(--gold);vertical-align:middle;margin:0 8px}
+}
+
+.tree{display:block}
+.fam{margin:0 0 34px;text-align:center}.fam:last-child{margin-bottom:0}
+.fam h4{font-size:1.1rem;color:var(--wine);margin-bottom:14px;padding-bottom:4px;border-bottom:1px dotted var(--gold);letter-spacing:.15em}
+.node{display:inline-flex;flex-direction:column;align-items:center;justify-content:center;min-width:128px;padding:7px 14px;background:var(--wine);color:var(--gold2);border:1px solid var(--gold);line-height:1.35}
+.node b{font-size:.92rem;font-weight:600}.node small{font-size:.72rem;opacity:.85}
+.node.t{background:var(--teal)}
+.node.x{background:#5b4326;color:#f3dfae}
+.couple{display:inline-flex;align-items:center;justify-content:center;gap:6px}
+.mar{color:var(--gold);font-size:1.1rem}
+.down{width:1px;height:22px;background:var(--gold);margin:0 auto}.down.dash{background:none;border-left:1px dashed var(--gold)}
+.kids{display:flex;justify-content:center;gap:12px}
+.kid{position:relative;padding-top:22px}
+.kid::before{content:"";position:absolute;top:0;left:-6px;right:-6px;border-top:1px solid var(--gold)}
+.kid:first-child::before{left:50%}.kid:last-child::before{right:50%}
+.kid::after{content:"";position:absolute;top:0;left:50%;height:22px;border-left:1px solid var(--gold)}
+.branches{display:flex;justify-content:center;align-items:center;gap:14px}
+.branch{display:flex;flex-direction:column;align-items:center}
+.between{display:flex;flex-direction:column;align-items:center;gap:4px;font-size:.78rem;color:#7a6446;min-width:70px}
+.between .line{display:block;width:1px;height:14px;background:var(--gold)}
+.tag{font-size:.78rem;color:var(--teal);border:1px dashed var(--gold);padding:4px 10px;line-height:1.4}
+.note{font-size:.82rem;color:#6a5236;margin-top:12px}
+@media(max-width:640px){
+.branches{flex-direction:column;gap:6px}
+.node{min-width:104px;padding:6px 8px}.node b{font-size:.84rem}.node small{font-size:.68rem}
+.couple{gap:3px}
+.kids{flex-direction:column;align-items:center;gap:0}
+.kid{padding-top:14px}.kid::before{display:none}.kid::after{height:14px}
+.kid:first-child{padding-top:0}.kid:first-child::after{display:none}
+.between{flex-direction:row;gap:10px;margin:8px 0}
+.between .line{width:30px;height:1px}
+}
+
+.royal .node{width:150px;min-width:0}
+.royal .couple{gap:0}
+.royal .mar{width:44px;text-align:center}
+.royal .down{width:1px;height:24px;margin:0 auto}
+.royal .kids{gap:14px}
+.royal .kid{padding-top:24px}
+.royal .kid::before{left:-7px;right:-7px;border:0;height:1px;background:var(--gold)}
+.royal .kid:first-child::before{left:50%;right:-7px}
+.royal .kid:last-child::before{right:50%;left:-7px}
+.royal .kid::after{left:50%;width:1px;height:24px;margin-left:-.5px;border:0;background:var(--gold)}
+@media(max-width:640px){
+.royal .node{width:118px}
+.royal .mar{width:28px}
+.royal .kids{gap:0}
+.royal .kid{padding-top:14px}
+.royal .kid::before{display:none}
+.royal .kid::after{height:14px}
+.royal .kid:first-child{padding-top:0}
+.royal .kid:first-child::after{display:none}
+.royal .down{height:14px}
+}
+</style></head><body><div class="sheet">
+<header><div class="cross">+ ANNO DOMINI MCDLXXX +</div>
+<h1>시녀한테 이러시면 안 되세요</h1>
+<div class="sub">Guía de la Corte de Castilla</div><div class="orn"></div>
+<p class="lead" style="margin-top:20px">1480년, 카스티야 궁정. 여왕을 모시는 시녀가 된 당신 앞에<br>국왕의 시선과 귀족들의 계산, 그리고 가문의 기대가 한꺼번에 드리운다.</p></header>
+<nav><a href="#intro">세계관</a><a href="#cast">등장인물</a><a href="#rel">관계도</a><a href="#tips">플레이 팁</a></nav>
+
+<section id="intro"><h2>La Corte<small>세계관</small></h2>
+<p class="lead">르네상스의 이베리아 반도, 두 왕국이 한 쌍의 군주 아래 묶여 가는 시대입니다. 당신은 왕실 수석 사냥꾼의 딸이자 수석 시녀장의 친족으로, 여왕 곁에서 시중을 드는 시녀입니다.</p>
+<div class="grid3">
+<div class="box"><h4>시대와 장소</h4><p>1480년의 카스티야 궁정. 아라곤의 국왕이자 카스티야의 공동왕인 페르난도 2세와, 카스티야의 여왕인 이사벨 1세가 함께 나라를 이끈다.</p></div>
+<div class="box"><h4>당신의 자리</h4><p>아버지 후안 데 보바디야가 사촌누이인 시녀장의 연줄로 들여보낸 왕실 시녀. 이 자리는 가문의 출세길이자, 실수 하나에 무거워질 짐이다.</p></div>
+<div class="box"><h4>궁정의 공기</h4><p>검소와 신앙을 앞세우는 여왕, 사냥과 카드놀이와 소문을 즐기는 국왕, 그 사이에서 체면과 야심으로 움직이는 귀족들.</p></div>
+</div></section>
+
+<section id="cast"><h2>Dramatis Personae<small>등장인물</small></h2>
+<p class="lead">연령은 모두 1480년 기준입니다.</p>
+<div class="filters"><button class="on" data-f="all">전체</button><button data-f="main">주연</button><button data-f="sub">조연</button><button data-f="etc">ETC</button></div>
+<div class="cards">
+<article class="card" data-g="main" data-c="f2" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓕ②.webp" alt="페르난도 2세"></div>
+<div class="info"><div class="badge">주연</div><h3>페르난도 2세</h3><div class="es">Fernando de Trastámara y Enríquez</div><div class="role">아라곤의 국왕 · 카스티야의 공동왕</div><div class="age">1452년생 · 28세</div>
+<p>이사벨 1세의 남편. 칼날 같은 계산과 인내로 평판이 나 있어서, 그를 '교활하다'고 말하는 이도 '가장 뛰어난 정치가'라고 말하는 이도 있다. 사냥과 카드놀이를 즐기는 호색한이기도 해서, 궁정 여인들 사이에서도 소문이 끊이지 않는다. 이번에는 당신에게 눈독을 들이는 중.</p><div class="tags"><i>국왕</i><i>호색한</i><i>정치가</i></div></div></article>
+<article class="card" data-g="main" data-c="i1" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓘ①.webp" alt="이사벨 1세"></div>
+<div class="info"><div class="badge">주연</div><h3>이사벨 1세</h3><div class="es">Isabel de Trastámara y Avís</div><div class="role">카스티야의 여왕</div><div class="age">1451년생 · 29세</div>
+<p>페르난도 2세의 아내. 엄격하고 검소해서 궁정의 사치와 방종을 좋아하지 않고, 한번 내린 결정은 쉽게 거두지 않는다. 신앙과 의무를 무겁게 여기는 사람이라 시녀들의 행실도 그냥 넘기지 않으며, 남편의 바람기 앞에서는 가끔 속을 드러낸다. 오랜 친우인 베아트리스 데 보바디야를 깊이 신뢰한다.</p><div class="tags"><i>여왕</i><i>엄격</i><i>신앙</i></div></div></article>
+<article class="card" data-g="main" data-c="bb" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓑⓑ.webp" alt="베아트리스 데 보바디야"></div>
+<div class="info"><div class="badge">주연</div><h3>베아트리스 데 보바디야</h3><div class="es">Beatriz de Bobadilla y Maldonado</div><div class="role">모야 후작부인 · 왕실 수석 시녀장</div><div class="age">1440년생 · 40세</div>
+<p>당신에게는 아버지 쪽 5촌 고모. 이사벨 1세가 왕위에 오르기 전 불안했던 시절부터 곁을 지킨 친우다. 가문과 체면을 중시해서 친족이라도 편을 들어주지 않지만, 한번 품은 사람은 끝까지 책임진다. 당신이 궁정에서 얻은 자리는 그녀의 인맥 덕이니, 실수를 하면 두 배로 무겁게 돌아올 것이다.</p><div class="tags"><i>시녀장</i><i>체면</i><i>책임</i></div></div></article>
+<article class="card" data-g="sub" data-c="fa" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓕⓐ.webp" alt="파드리케 알바레스 데 톨레도"></div>
+<div class="info"><div class="badge">조연</div><h3>파드리케 알바레스 데 톨레도</h3><div class="es">Fadrique Álvarez de Toledo y Enríquez</div><div class="role">알바 공작 가문의 후계자</div><div class="age">1460년생 · 20세</div>
+<p>사촌형 페르난도 2세의 최측근. 장난스러운 능청 뒤에는 칼날 같은 계산이 있다. 전쟁은 그에게 두려운 일이 아니라 가문의 이름을 드높일 무대다. 그 웃음이 어디까지 진심인지는 가늠하기 어렵다. 가문을 지키는 일이라면 사촌형의 청이든 왕명이든 마다하지 않을 사람.</p><div class="tags"><i>능청</i><i>가문</i><i>최측근</i></div></div></article>
+<article class="card" data-g="sub" data-c="gc" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓖⓒ.webp" alt="곤살로 데 코르도바"></div>
+<div class="info"><div class="badge">조연</div><h3>곤살로 데 코르도바</h3><div class="es">Gonzalo Fernández de Córdoba</div><div class="role">여왕 근위대 · 산티아고 기사단원</div><div class="age">1453년생 · 27세</div>
+<p>말솜씨와 춤, 마상 무예까지 두루 갖춘 궁정의 총아. 명문 아길라르 가문의 차남이라 형의 그늘에 가려 있던 만큼, 공을 세워 명성을 얻으려는 야심이 크다. 호탕하고 능글맞아서 시녀에게도 거리낌 없이 농담을 건넨다. 사치와 명성을 좋아하는 허영도 있어서 질투하는 이도 많다.</p><div class="tags"><i>기사</i><i>호탕</i><i>야심</i></div></div></article>
+<article class="card" data-g="sub" data-c="dp" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓓⓟ.webp" alt="디에고 데 파체코"></div>
+<div class="info"><div class="badge">조연</div><h3>디에고 데 파체코</h3><div class="es">Diego López de Pacheco</div><div class="role">비예나 후작</div><div class="age">1456년생 · 24세</div>
+<p>한때 카스티야 정국을 쥐고 흔들었던 아버지 후안 데 파체코의 후광을 입은 젊은 귀족. 부친이 세상을 뜬 뒤 가문은 왕위 계승 전쟁에서 이사벨 1세의 반대편에 섰다가 기세가 꺾였다. 위로는 비굴할 만큼 몸을 낮추고, 아래로는 그만큼 사람을 짓누르며 잃은 위신을 보상받으려 한다.</p><div class="tags"><i>후작</i><i>열등감</i><i>위계</i></div></div></article>
+<article class="card" data-g="sub" data-c="ms" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓜⓢ.webp" alt="마리아 데 실바"></div>
+<div class="info"><div class="badge">조연</div><h3>마리아 데 실바</h3><div class="es">María de Silva y Castañeda</div><div class="role">시녀 · 시푸엔테스 백작 가문</div><div class="age">1458년생 · 22세</div>
+<p>당신과 같이 여왕을 모시는 동료. 연애담과 기사 이야기에 푹 빠져 궁정 연애시를 읊거나 몽상에 잠기곤 한다. 겉으로는 새침하고 도도한 척하지만, 남의 사랑 이야기를 들을 때는 눈이 반짝인다. 가까워지면 궁정의 비밀을 가장 먼저 흘려주는 사람이 될 것이다.</p><div class="tags"><i>시녀 동료</i><i>몽상가</i><i>소문</i></div></div></article>
+<article class="card" data-g="sub" data-c="jb" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓙⓑ.webp" alt="후안 데 보바디야"></div>
+<div class="info"><div class="badge">조연</div><h3>후안 데 보바디야</h3><div class="es">Juan de Bobadilla y Ulloa</div><div class="role">당신의 아버지 · 왕실 수석 사냥꾼</div><div class="age">1420년생 · 60세</div>
+<p>호탕하고 수다스러운 데다 허풍이 심하지만, 위아래 눈치를 읽는 처세만큼은 정확하다. 사촌누이가 시녀장으로 있는 연줄을 이용해 당신을 왕실 시녀로 들였고, 이 자리가 가문의 출세길이 되길 바란다. 다만 왕의 여색 편력을 가까이서 봐온 탓에, 딸이 그 시선에 걸릴까 속으로는 마음을 졸인다.</p><div class="tags"><i>아버지</i><i>허풍</i><i>처세</i></div></div></article>
+<article class="card" data-g="sub" data-c="lv" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓛⓥ.webp" alt="레오노르 데 바디요"></div>
+<div class="info"><div class="badge">조연</div><h3>레오노르 데 바디요</h3><div class="es">Leonor Álvarez de Badillo</div><div class="role">당신의 어머니</div><div class="age">1425년생 · 55세</div>
+<p>후안 데 보바디야의 아내. 입담이 좋고 허세가 있어서 어느 모임에서든 목소리가 가장 먼저 들리고, 가문의 체면을 끔찍이 챙긴다. 모든 판단의 기준은 가문의 보존이라 당신의 마음보다 집안의 이익을 먼저 따질 때가 많다. 그래도 딸이 곤란해지면 가장 먼저 나서서 편을 드는 사람이기도 하다.</p><div class="tags"><i>어머니</i><i>체면</i><i>입담</i></div></div></article>
+<article class="card" data-g="sub" data-c="ii" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓘⓘ.webp" alt="인판타 이사벨"></div>
+<div class="info"><div class="badge">조연</div><h3>인판타 이사벨</h3><div class="es">Isabel de Trastámara y Trastámara</div><div class="role">열 살의 맏공주</div><div class="age">1470년생 · 10세</div>
+<p>이사벨 1세와 페르난도 2세의 장녀. 온화한 성품에 신앙심이 깊어서 어머니를 꼭 닮았다는 말을 듣고, 어린 동생들을 살뜰히 챙기는 모범적인 맏이. 소심해서 속마음을 쉽게 꺼내지 못하지만, 낯익은 시녀 앞에서는 조용히 손을 잡아오기도 한다. 포르투갈 왕실과 혼담이 오가고 있다.</p><div class="tags"><i>공주</i><i>온화</i><i>혼담</i></div></div></article>
+<article class="card" data-g="sub" data-c="ij" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓘⓙ.webp" alt="인판테 후안"></div>
+<div class="info"><div class="badge">조연</div><h3>인판테 후안</h3><div class="es">Juan de Trastámara y Trastámara</div><div class="role">아스투리아스 공 · 왕위 후계자</div><div class="age">1478년생 · 2세</div>
+<p>세비야에서 태어난 두 살배기 장남. 오랜 기다림 끝에 얻은 아들이라 온 궁정과 두 왕국이 그의 건강에 시선을 모으고 있다. 몸이 약해 유모와 의관이 늘 곁을 지킨다. 고집이 세서 마음에 들지 않으면 작은 몸으로 단호한 눈빛을 보낸다. 궁정에는 그가 무사히 자라기만을 바라는 이가 많다.</p><div class="tags"><i>왕세자</i><i>병약</i><i>고집</i></div></div></article>
+<article class="card" data-g="sub" data-c="j1" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓙ①.webp" alt="인판타 후아나"></div>
+<div class="info"><div class="badge">조연</div><h3>인판타 후아나</h3><div class="es">Juana de Trastámara y Trastámara</div><div class="role">차녀 · 지난해 겨울 톨레도 출생</div><div class="age">1479년생 · 1세</div>
+<p>이사벨 1세와 페르난도 2세의 갓난아기. 낯을 심하게 가려서 처음 보는 얼굴이 다가오면 울음을 터뜨리곤 한다. 예민하고 고집이 세서 한번 마음이 상하면 달래기 어렵고, 말수가 적은 아이의 눈빛에는 벌써 알 수 없는 깊이가 있다. 유모들은 이 아이가 감정이 너무 풍부한 것 같다며 수군거린다.</p><div class="tags"><i>공주</i><i>낯가림</i><i>예민</i></div></div></article>
+<article class="card" data-g="sub" data-c="ga" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓖⓐ.webp" alt="가르시아 알바레스 데 톨레도"></div>
+<div class="info"><div class="badge">조연</div><h3>가르시아 알바레스 데 톨레도</h3><div class="es">García Álvarez de Toledo y Carrillo de Toledo</div><div class="role">알바 공작 · 대귀족</div><div class="age">1424년생 · 56세</div>
+<p>페르난도 2세의 이모부. 왕위 계승 전쟁 때 이사벨 1세와 페르난도 2세의 편에 섰고, 그 공으로 백작에서 공작으로 격상되었다. 의무와 기사도를 삶의 원칙으로 삼는 무인이라 말수가 적고 눈빛이 무겁다. 칭찬도 꾸짖음처럼 들리지만, 한번 신뢰한 사람에게는 말없이 오래 신의를 지킨다.</p><div class="tags"><i>공작</i><i>무인</i><i>신의</i></div></div></article>
+<article class="card" data-g="etc" data-c="bc" tabindex="0">
+<div class="portrait"><img src="https://raw.githubusercontent.com/mn-jo/re_ib/refs/heads/main/1-ⓑⓒ.webp" alt="베아트리스 라 카사도라"></div>
+<div class="info"><div class="badge">ETC</div><h3>베아트리스 라 카사도라</h3><div class="es">Beatriz “La Cazadora” de Bobadilla</div><div class="role">자유 설정에서 USER 대신 등장 · 카스티야 궁정 시녀</div><div class="age">1460년생 · 20세</div>
+<p>동명의 5촌 고모 베아트리스 데 보바디야가 수석 시녀장으로 있다. 왕실 수석 사냥꾼 후안 데 보바디야의 딸로, 사냥꾼이라는 뜻의 '라 카사도라'가 별칭. 능청스럽고 당돌해서, 웃는 얼굴로 상대를 떠보고 원하는 것은 결국 손에 넣고야 만다.</p><div class="tags"><i>ETC</i><i>당돌</i><i>능청</i></div></div></article>
+</div>
+<div class="box" style="margin-top:30px"><h4 style="color:var(--wine)">ETC에 대하여</h4><p style="font-size:.92rem">베아트리스 라 카사도라는 자유 설정에서 당신 대신 등장하는 인물입니다. 다른 두 시작 설정에서는 등장하지 않는 대신 당신이 그 자리에 섭니다. 다른 두 시작 설정의 당신과 자유 설정의 베아트리스 라 카사도라는 후안 데 보바디야와 레오노르 데 바디요의 딸, 베아트리스 데 보바디야의 5촌 조카라는 설정이 동일합니다.</p></div>
+</section>
+
+<section id="rel"><h2>Árbol y Alianzas<small>관계도</small></h2>
+<p class="lead">누가 누구와 이어져 있는지 알면 대화가 훨씬 입체적이 됩니다.</p>
+<div class="box tree"><div class="fam royal"><h4>왕실</h4>
+<div class="couple"><div class="node "><b>페르난도 2세</b><small>아라곤 국왕</small></div><span class="mar">&#9884;</span><div class="node "><b>이사벨 1세</b><small>카스티야 여왕</small></div></div>
+<div class="down"></div>
+<div class="kids">
+<div class="kid"><div class="node t"><b>인판타 이사벨</b><small>장녀 · 10세</small></div></div>
+<div class="kid"><div class="node t"><b>인판테 후안</b><small>장남 · 2세</small></div></div>
+<div class="kid"><div class="node t"><b>인판타 후아나</b><small>차녀 · 1세</small></div></div></div></div><div class="fam"><h4>알바 가문</h4>
+<div class="branches">
+<div class="branch">
+<div class="couple"><div class="node x"><b>후안 2세</b><small>페르난도의 아버지</small></div><span class="mar">&#9884;</span><div class="node x"><b>후아나 엔리케스</b><small>페르난도의 어머니</small></div></div>
+<div class="down"></div><div class="node "><b>페르난도 2세</b><small>아라곤 국왕</small></div></div>
+<div class="between"><span>어머니끼리<br>자매</span><span class="line"></span><span>두 아들은<br>사촌</span></div>
+<div class="branch">
+<div class="couple"><div class="node x"><b>마리아 엔리케스</b><small>파드리케의 어머니</small></div><span class="mar">&#9884;</span><div class="node "><b>가르시아 알바레스 데 톨레도</b><small>알바 공작</small></div></div>
+<div class="down"></div><div class="node "><b>파드리케 알바레스 데 톨레도</b><small>알바 공자</small></div></div>
+</div>
+<p class="note">가르시아는 페르난도의 이모부이고, 파드리케는 페르난도의 사촌동생이자 최측근입니다.</p></div><div class="fam"><h4>보바디야 가문</h4>
+<div class="branches">
+<div class="branch">
+<div class="node "><b>베아트리스 데 보바디야</b><small>모야 후작부인 · 수석 시녀장</small></div>
+<div class="down dash"></div>
+<div class="tag">당신의 아버지 쪽 5촌 고모<br>이사벨 1세의 오랜 친우</div></div>
+<div class="between"><span class="line"></span><span>사촌 남매<br>(부계)</span><span class="line"></span></div>
+<div class="branch">
+<div class="couple"><div class="node "><b>후안 데 보바디야</b><small>왕실 수석 사냥꾼</small></div><span class="mar">&#9884;</span><div class="node "><b>레오노르 데 바디요</b><small>후안의 아내</small></div></div>
+<div class="down"></div><div class="node t"><b>당신</b><small>왕실 시녀</small></div></div>
+</div></div></div></section>
+
+<section id="tips"><h2>Consejos<small>플레이 팁</small></h2>
+<ol class="steps">
+<li><b>국왕의 시선은 피하기 어렵습니다.</b> 이사벨 1세는 시녀의 행실을 그냥 넘기지 않으며, 친척 베아트리스 데 보바디야와 아버지 후안 데 보바디야은 당신이 그 눈에 걸릴까 마음을 졸입니다.</li>
+<li><b>동료와 친해지세요.</b> 마리아 데 실바와 가까워지면 궁정의 비밀을 가장 먼저 들을 수 있습니다.</li>
+<li><b>가문의 이익과 마음 사이에서 고르세요.</b> 어머니 레오노르 데 바디요는 집안을 먼저 따지지만, 당신이 곤란할 때는 가장 먼저 편을 들어줍니다.</li>
+</ol></section>
+<footer><div class="orn" style="margin-bottom:14px"></div>시녀한테 이러시면 안 되세요 &middot; 궁정 안내서</footer>
+</div>
+<script>
+document.querySelectorAll('.filters button').forEach(b=>b.onclick=()=>{
+document.querySelectorAll('.filters button').forEach(x=>x.classList.remove('on'));b.classList.add('on');
+const f=b.dataset.f;document.querySelectorAll('.card').forEach(c=>c.classList.toggle('hide',f!=='all'&&c.dataset.g!==f));});
+</script></body></html>
